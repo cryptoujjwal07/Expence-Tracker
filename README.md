@@ -56,7 +56,7 @@ OR
 
 ## 📂 GitHub Repository
 
-👉 https://github.com/cryptoujjwal07/Marketing-Mojito-Assignment
+👉 https://github.com/cryptoujjwal07/Expence-Tracker
 
 ---
 
@@ -65,4 +65,4 @@ OR
 Clone the repository:
 
 ```bash
-git clone https://github.com/cryptoujjwal07/Marketing-Mojito-Assignment.git
+git clone https://github.com/cryptoujjwal07/Expence-Tracker.git
